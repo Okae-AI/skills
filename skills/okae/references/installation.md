@@ -24,5 +24,6 @@ dashboard, reuse their existing selection and settings.
 When the owner wants to try an assessment, use available GitHub tools or run
 `okae assessments run --json` without a target to list open PRs. Distinguish an empty
 list from a failed request. Run the chosen PR once and report its assessed revision and
-result. After an interrupted wait, inspect the accepted ID. For a missing or failed
-assessment follow [troubleshooting](https://docs.okae.ai/docs/troubleshooting).
+result. A member needs write access to the repository on GitHub to run its checks.
+After an interrupted wait, inspect the accepted ID. For a missing or failed assessment
+follow [troubleshooting](https://docs.okae.ai/docs/troubleshooting).

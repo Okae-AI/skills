@@ -20,6 +20,10 @@ the agreed draft with `okae config apply --file changes.json --yes`. Read the li
 result back. If the revision changed, refresh, rebase the draft on current values
 and preview again. Explain the effect of enabling GitHub approvals.
 
+Organisation members can read settings and preview changes, but only an organisation
+owner can apply them. When a member wants a change, put it in the root `okae.yml` and
+open a PR, or hand the agreed preview to an owner to apply.
+
 If a file overrides the field or is invalid, fix the reported key in the root
 `okae.yml` and preview the patch with `okae config preview --json`. From outside
 the repo pass `--repo OWNER/NAME --file /path/to/your-repo/okae.yml`. Show the
